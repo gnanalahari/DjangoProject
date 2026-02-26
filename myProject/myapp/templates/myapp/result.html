@@ -1,0 +1,37 @@
+{% extends 'myapp/base.html' %}
+
+{% block title %}Submitted Data{% endblock %}
+
+{% block content %}
+
+<div class="container mt-5">
+
+    <h3 class="text-center mb-4">Submitted Application Details</h3>
+
+    <table class="table table-bordered table-striped text-center">
+
+        <thead class="table-dark">
+            <tr>
+                <th>Name</th>
+                <th>Phone Number</th>
+                <th>Email</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>{{ name }}</td>
+                <td>{{ phone }}</td>
+                <td>{{ email }}</td>
+            </tr>
+        </tbody>
+
+    </table>
+
+    <div class="text-center mt-3">
+        <a href="/" class="btn btn-primary">Go Back</a>
+    </div>
+
+</div>
+
+{% endblock %}
